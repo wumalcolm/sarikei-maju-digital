@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sarikei Maju Digital — Pitch Summary</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'DM Sans', sans-serif; background: #f5f4f0; color: #1a1a1a; padding: 2rem 1rem; }
+    .page { max-width: 960px; margin: 0 auto; }
+
+    .cover { background: #04342C; border-radius: 16px; padding: 2.5rem 3rem; margin-bottom: 1.5rem; position: relative; overflow: hidden; }
+    .cover-bg { position: absolute; top: -40px; right: -40px; width: 320px; height: 320px; border-radius: 50%; background: rgba(29,158,117,0.12); pointer-events: none; }
+    .cover-bg2 { position: absolute; bottom: -60px; left: 120px; width: 200px; height: 200px; border-radius: 50%; background: rgba(29,158,117,0.07); pointer-events: none; }
+
+    .label { font-size: 10px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #888; margin-bottom: 8px; }
+
+    .tracks { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px; }
+    .track { border-radius: 12px; overflow: hidden; }
+    .track-head { padding: 16px 20px; }
+    .track-body { padding: 16px 20px; }
+    .track-point { font-size: 12px; display: flex; gap: 8px; margin-bottom: 7px; line-height: 1.55; }
+    .track-metrics { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin-top: 14px; }
+    .tm { border-radius: 8px; padding: 10px 8px; text-align: center; }
+
+    .hub { background: #fff; border: 0.5px solid rgba(0,0,0,0.1); border-radius: 12px; padding: 1.25rem 1.5rem; margin-bottom: 14px; }
+    .hub-grid { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 10px; margin-top: 12px; }
+    .hub-item { background: #f5f4f0; border-radius: 8px; padding: 10px 12px; text-align: center; }
+
+    .pavilion { background: #E1F5EE; border: 1px solid #5DCAA5; border-radius: 12px; padding: 16px 20px; margin-bottom: 14px; display: grid; grid-template-columns: auto 1fr; gap: 16px; align-items: center; }
+    .pav-dot { width: 44px; height: 44px; border-radius: 50%; background: #085041; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+
+    .quote-block { background: #04342C; border-radius: 12px; padding: 2rem 2.25rem; }
+
+    @media (max-width: 640px) {
+      .tracks { grid-template-columns: 1fr; }
+      .hub-grid { grid-template-columns: 1fr 1fr; }
+      .cover { padding: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- Cover -->
+  <div class="cover">
+    <div class="cover-bg"></div>
+    <div class="cover-bg2"></div>
+    <div style="position: relative;">
+      <div style="font-size: 10px; font-weight: 500; color: #5DCAA5; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 10px;">Central Region Residents Meeting — Sarawak Ku Sayang 2026</div>
+      <div style="font-family: 'DM Serif Display', serif; font-size: 32px; color: #E1F5EE; line-height: 1.2; margin-bottom: 6px;">Sarikei Maju Digital</div>
+      <div style="font-family: 'DM Serif Display', serif; font-size: 16px; color: #5DCAA5; font-style: italic; margin-bottom: 18px;">Sarawak's First Dual-Track Innovation Division</div>
+      <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 22px;">
+        <span style="font-size: 11px; font-weight: 500; padding: 4px 12px; border-radius: 20px; background: rgba(29,158,117,0.2); color: #9FE1CB;">YBhg. Datu Michael Ronnie Langgong — Resident, Sarikei Division</span>
+        <span style="font-size: 11px; font-weight: 500; padding: 4px 12px; border-radius: 20px; background: rgba(29,158,117,0.2); color: #9FE1CB;">Aug 7–9, 2026</span>
+        <span style="font-size: 11px; font-weight: 500; padding: 4px 12px; border-radius: 20px; background: rgba(29,158,117,0.2); color: #9FE1CB;">Officiated by the Premier of Sarawak</span>
+      </div>
+      <div style="background: rgba(255,255,255,0.07); border: 0.5px solid rgba(93,202,165,0.25); border-radius: 10px; padding: 14px 18px;">
+        <div style="font-size: 10px; font-weight: 500; color: #5DCAA5; letter-spacing: 0.09em; text-transform: uppercase; margin-bottom: 6px;">Vision</div>
+        <div style="font-size: 14px; color: #E1F5EE; line-height: 1.7;">To shape Sarikei Division into a <span style="color: #9FE1CB; font-weight: 500;">forward-looking division</span> strengthened by <span style="color: #9FE1CB; font-weight: 500;">innovation</span>, <span style="color: #9FE1CB; font-weight: 500;">digital capability</span>, and <span style="color: #9FE1CB; font-weight: 500;">cross-sector collaboration</span>.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tracks -->
+  <div class="tracks">
+
+    <div class="track" style="border: 1.5px solid #AFA9EC;">
+      <div class="track-head" style="background: #26215C;">
+        <div style="font-size: 10px; font-weight: 500; color: #AFA9EC; letter-spacing: 0.07em; text-transform: uppercase; margin-bottom: 5px;">Track A — Completed</div>
+        <div style="font-family: 'DM Serif Display', serif; font-size: 19px; color: #E1F5EE; margin-bottom: 3px;">Sarikei Innovation Leap 2026</div>
+        <div style="font-size: 12px; color: #AFA9EC;">Sarawak Civil Service Officers</div>
+      </div>
+      <div class="track-body" style="background: #EEEDFE;">
+        <div class="track-point" style="color: #3C3489;"><span style="color: #534AB7; font-weight: 500; flex-shrink: 0;">→</span>Innovation mindset and design thinking for public service delivery</div>
+        <div class="track-point" style="color: #3C3489;"><span style="color: #534AB7; font-weight: 500; flex-shrink: 0;">→</span>Real solutions built for real division-level challenges</div>
+        <div class="track-point" style="color: #3C3489;"><span style="color: #534AB7; font-weight: 500; flex-shrink: 0;">→</span>Civil servant innovation champions trained and active</div>
+        <div class="track-metrics">
+          <div class="tm" style="background: #26215C;">
+            <div style="font-family: 'DM Serif Display', serif; font-size: 22px; color: #E1F5EE; line-height: 1;">40</div>
+            <div style="font-size: 9px; color: #AFA9EC; margin-top: 3px; font-weight: 500;">officers</div>
+          </div>
+          <div class="tm" style="background: #26215C;">
+            <div style="font-family: 'DM Serif Display', serif; font-size: 22px; color: #E1F5EE; line-height: 1;">7</div>
+            <div style="font-size: 9px; color: #AFA9EC; margin-top: 3px; font-weight: 500;">teams</div>
+          </div>
+          <div class="tm" style="background: #26215C;">
+            <div style="font-family: 'DM Serif Display', serif; font-size: 22px; color: #5DCAA5; line-height: 1;">+7.6%</div>
+            <div style="font-size: 9px; color: #AFA9EC; margin-top: 3px; font-weight: 500;">growth</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="track" style="border: 1.5px solid #EF9F27;">
+      <div class="track-head" style="background: #412402;">
+        <div style="font-size: 10px; font-weight: 500; color: #FAC775; letter-spacing: 0.07em; text-transform: uppercase; margin-bottom: 5px;">Track B — Live 7–8 Aug</div>
+        <div style="font-family: 'DM Serif Display', serif; font-size: 19px; color: #E1F5EE; margin-bottom: 3px;">AI for Entrepreneurs</div>
+        <div style="font-size: 12px; color: #FAC775;">Delivered by Youthopia × SIC × iCube</div>
+      </div>
+      <div class="track-body" style="background: #FAEEDA;">
+        <div class="track-point" style="color: #412402;"><span style="color: #854F0B; font-weight: 500; flex-shrink: 0;">→</span>AI tools for productivity, automation, and customer support</div>
+        <div class="track-point" style="color: #412402;"><span style="color: #854F0B; font-weight: 500; flex-shrink: 0;">→</span>Hands-on builds — AI assistant for every participant's business</div>
+        <div class="track-point" style="color: #412402;"><span style="color: #854F0B; font-weight: 500; flex-shrink: 0;">→</span>SEA-proven delivery: Youthopia, 6 years, 68,000+ participants</div>
+        <div class="track-metrics">
+          <div class="tm" style="background: #633806;">
+            <div style="font-size: 9px; color: #FAC775; margin-bottom: 4px; font-weight: 500;">Day 1</div>
+            <div style="font-size: 10px; color: #E1F5EE; font-weight: 500; line-height: 1.3;">Discover & Learn</div>
+          </div>
+          <div class="tm" style="background: #633806;">
+            <div style="font-size: 9px; color: #FAC775; margin-bottom: 4px; font-weight: 500;">Day 2</div>
+            <div style="font-size: 10px; color: #E1F5EE; font-weight: 500; line-height: 1.3;">Build & Deploy</div>
+          </div>
+          <div class="tm" style="background: #633806;">
+            <div style="font-size: 9px; color: #FAC775; margin-bottom: 4px; font-weight: 500;">Outcome</div>
+            <div style="font-size: 10px; color: #5DCAA5; font-weight: 500; line-height: 1.3;">SIC Certified</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Hub -->
+  <div class="hub">
+    <div style="display: grid; grid-template-columns: 1fr auto; gap: 20px; align-items: center;">
+      <div>
+        <div class="label">Where Both Tracks Converge</div>
+        <div style="font-family: 'DM Serif Display', serif; font-size: 20px; color: #1a1a1a; margin-bottom: 6px;">Sarikei Innovation Center</div>
+        <div style="font-size: 13px; color: #555; line-height: 1.65;">Sarikei's permanent dual-sector innovation hub managed by iCube Innovation — not an event space, not a one-off programme. The infrastructure that keeps Sarikei's innovation momentum running long after any single event ends.</div>
+      </div>
+      <div style="text-align: center; flex-shrink: 0;">
+        <div style="width: 72px; height: 72px; border-radius: 50%; background: #04342C; display: flex; align-items: center; justify-content: center; margin: 0 auto 6px;">
+          <div style="font-family: 'DM Serif Display', serif; font-size: 13px; color: #9FE1CB; text-align: center; line-height: 1.3;">SIC<br><span style="font-size: 9px;">Hub</span></div>
+        </div>
+        <div style="font-size: 10px; color: #888; line-height: 1.4;">Managed by<br><strong style="color: #555;">iCube Innovation</strong></div>
+      </div>
+    </div>
+    <div class="hub-grid">
+      <div class="hub-item">
+        <div style="font-size: 12px; font-weight: 500; color: #1a1a1a; margin-bottom: 3px;">Permanent</div>
+        <div style="font-size: 10px; color: #888;">Not event-based</div>
+      </div>
+      <div class="hub-item">
+        <div style="font-size: 12px; font-weight: 500; color: #1a1a1a; margin-bottom: 3px;">Dual-sector</div>
+        <div style="font-size: 10px; color: #888;">Public + private</div>
+      </div>
+      <div class="hub-item">
+        <div style="font-size: 12px; font-weight: 500; color: #1a1a1a; margin-bottom: 3px;">Scalable</div>
+        <div style="font-size: 10px; color: #888;">Replicable model</div>
+      </div>
+      <div class="hub-item">
+        <div style="font-size: 12px; font-weight: 500; color: #1a1a1a; margin-bottom: 3px;">iCube managed</div>
+        <div style="font-size: 10px; color: #888;">Professional ops</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pavilion -->
+  <div class="pavilion">
+    <div class="pav-dot">
+      <svg width="20" height="20" viewBox="0 0 22 22" fill="none">
+        <rect x="2" y="10" width="18" height="10" rx="2" stroke="#9FE1CB" stroke-width="1.5"/>
+        <path d="M1 10L11 3L21 10" stroke="#9FE1CB" stroke-width="1.5" stroke-linecap="round"/>
+        <rect x="8" y="14" width="6" height="6" rx="1" stroke="#9FE1CB" stroke-width="1.5"/>
+      </svg>
+    </div>
+    <div>
+      <div style="font-size: 10px; font-weight: 500; color: #085041; letter-spacing: 0.07em; text-transform: uppercase; margin-bottom: 5px;">Sarikei Resident Office Pavilion — Aug 7–9, all 3 days</div>
+      <div style="font-size: 12px; color: #085041; line-height: 1.65;">SIC is present as a <strong>collaborating partner</strong> — showcasing Innovation Leap 2026 civil servant solutions, SIC's milestone journey, and live AI for Entrepreneurs outputs. By Day 3, the pavilion displays certified results from both completed programmes side by side.</div>
+    </div>
+  </div>
+
+  <!-- Quote -->
+  <div class="quote-block">
+    <div style="font-family: 'DM Serif Display', serif; font-size: 48px; color: #1D9E75; line-height: 0.8; margin-bottom: 12px;">"</div>
+    <div style="font-size: 14px; color: #E1F5EE; line-height: 1.8; font-style: italic; margin-bottom: 14px;">Sarikei is committed to playing its part in Sarawak Ku Sayang by strengthening digital readiness and innovation capacity within the Division. Through efforts involving our civil servants, entrepreneurs, and the support of Sarikei Innovation Center, we are building momentum that can continue beyond a single programme or event. What matters is that this journey has begun, and we remain committed to carrying it forward for the benefit of our people and the wider aspirations of Sarawak.</div>
+    <div style="font-size: 12px; color: #5DCAA5; font-weight: 500;">— YBhg. Datu Michael Ronnie Langgong, Resident of Sarikei Division</div>
+  </div>
+
+</div>
+</body>
+</html>
